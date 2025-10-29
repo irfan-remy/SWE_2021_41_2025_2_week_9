@@ -25,14 +25,19 @@ def sum_of_squares_of_even(even_int_list: List[int]) -> int:
     Returns:
         The sum of the squares of all even numbers in the list.
     """
-    # TODO: Implement sum_of_squares_of_even
-    pass
+    
+    sum_of_squares = 0
+
+    for num in even_int_list:
+        sum_of_squares += num ** 2
+
+    return sum_of_squares
 
 # Main function
 def main():
     # Example list
     int_list = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
-    even_int_list = even_list(int_list)
+    even_int_list = [2, 4, 6, 8, 10]
     output = sum_of_squares_of_even(even_int_list)
     print(output)
 
